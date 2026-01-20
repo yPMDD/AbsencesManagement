@@ -1,0 +1,39 @@
+{
+	"absences": [
+		{
+			"id": "T-2024-0012",
+			"studentName": "Saad AT",
+			"date": "15/05/2023",
+			"className": "Quantum Mechanics",
+			"email": "Saad@gmail.com"
+		},
+		{
+			"id": "C-2024-0013",
+			"studentName": "Taha AKK",
+			"date": "12/05/2023",
+			"className": "Machine Learning",
+			"email": "Taha@gmail.com"
+		},
+		{
+			"id": "R-2024-0014",
+			"studentName": "Laaribi Ali",
+			"date": "10/05/2023",
+			"className": "Data Structures",
+			"email": "Aligmail.com"
+		},
+		{
+			"id": "C-2024-0012",
+			"studentName": "Saad AT",
+			"date": "05/05/2023",
+			"className": "Calculus",
+			"email": "Saad@gmail.com"
+		},
+		{
+			"id": "C-2024-0013",
+			"studentName": "Taha AKK",
+			"date": "02/05/2023",
+			"className": "Biology 101",
+			"email": "Taha@gmail.com"
+		}
+	]
+}
